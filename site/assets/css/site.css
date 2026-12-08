@@ -191,3 +191,10 @@ body:not(.bizberg_transparent_header) header#masthead .sticky .navbar-nav li ul 
   color: #fff;
   filter: none;
 }
+
+/* Same theme hover rule hit the .btn-primary buttons (hero "Do We Fit", header
+   "Contact us"): blue text on a darker blue background on hover. */
+body a.btn.btn-primary:hover,
+body a.btn.btn-primary:focus-visible {
+  color: #fff;
+}
