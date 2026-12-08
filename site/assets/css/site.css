@@ -169,3 +169,11 @@ body:not(.bizberg_transparent_header) header#masthead .sticky .navbar-nav li ul 
 .ri-fees__table[data-price-mode="couple"] [data-price="single"],
 .ri-fees__table[data-price-mode="single"] [data-price="couple"] { display: none; }
 .ri-fees__caption { font-style: italic; margin: 0 0 16px; font-size: 14px; color: var(--ri-muted); }
+
+/* Elementor buttons: a theme link-hover rule turned the text the same blue as
+   the button, so it vanished on hover. Keep it white and darken the button. */
+.elementor-widget-button .elementor-button-wrapper a.elementor-button:hover,
+.elementor-widget-button .elementor-button-wrapper a.elementor-button:focus-visible {
+  color: #fff;
+  filter: brightness(.9);
+}
