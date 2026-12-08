@@ -177,3 +177,17 @@ body:not(.bizberg_transparent_header) header#masthead .sticky .navbar-nav li ul 
   color: #fff;
   filter: brightness(.9);
 }
+
+/* Secondary (outline) Elementor button, e.g. the Client Guide under the video. */
+.elementor-widget-button .elementor-button-wrapper a.elementor-button.ri-btn-outline {
+  background-color: #fff;
+  color: #0088cc;
+  box-shadow: inset 0 0 0 2px #0088cc;
+  font-size: 18px;
+}
+.elementor-widget-button .elementor-button-wrapper a.elementor-button.ri-btn-outline:hover,
+.elementor-widget-button .elementor-button-wrapper a.elementor-button.ri-btn-outline:focus-visible {
+  background-color: #0088cc;
+  color: #fff;
+  filter: none;
+}
